@@ -11,6 +11,6 @@ public class GestorPedidos {
 
     public String confirmar(String codigoPedido, MetodoEnvio envio, double pesoKg) {
         double tarifa = envio.calcularTarifa(pesoKg);
-        return "PENDIENTE_DIP | " + codigoPedido + " | $" + String.format(Locale.US, "%.2f", tarifa);
+        return "Pedido " + codigoPedido + " | $" + String.format(Locale.US, "%.2f", tarifa) + " | " + canal.notificar("Pedido " + codigoPedido + " (" + envio.getNombre() + ")");
     }
 }
