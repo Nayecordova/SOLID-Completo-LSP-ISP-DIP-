@@ -1,4 +1,4 @@
-// TODO 2b (ISP): Implementar solo CanalNotificacion y EnviadorSms (sin metodos de correo ni impresora).
+
 public class NotificadorSms implements CanalNotificacion, EnviadorSms {
 
     @Override

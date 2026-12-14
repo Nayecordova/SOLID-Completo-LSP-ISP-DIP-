@@ -3,7 +3,7 @@ public class Main {
         MetodoEnvio terrestre = new EnvioTerrestre();
         MetodoEnvio retiro = new EnvioRetiroTienda();
 
-        GestorPedidos gestorCorreo = new GestorPedidos(new NotificadorEmail());
+        GestorPedidos gestorCorreo = new GestorPedidos(new NotificadorSms());
         GestorPedidos gestorSms = new GestorPedidos(new NotificadorSms());
 
         System.out.println(gestorCorreo.confirmar("PED-101", terrestre, 4.0));
